@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Issue — For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PAGE 1: QUESTION GATE -->
+  <main id="gate">
+    <div class="gate-card">
+      <div class="gate-bar">
+        <span>PAGE 01 / CHECKPOINT</span>
+        <span>DEC.25</span>
+      </div>
+      <div class="gate-body">
+        <div class="gate-tag">Before you read the issue</div>
+        <h1 class="gate-q">Do you love me<br>ngayong pasko?</h1>
+        <p class="gate-sub" id="gateSub">Choose wisely to unlock your Christmas zine.</p>
+
+        <div class="choice-arena" id="arena">
+          <button class="btn-yes" id="yesBtn" type="button">Yes</button>
+          <button class="btn-no" id="noBtn" type="button">No</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE 2: ZINE PAGE -->
+  <div id="zine">
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">DEC.25 ISSUE</div>
+        <nav class="nav">
+          <a href="#letter">Letter</a>
+          <a href="#moments">Envelopes</a>
+          <a href="#archive">Archive</a>
+          <button id="questionBtn" type="button">Question</button>
+        </nav>
+      </header>
+
+      <section class="hero" id="letter">
+        <div class="hero-photo-wrap">
+          <div class="frame">
+            <img src="IMAGES/baby%20face.jpeg" alt="Baby Face">
+          </div>
+        </div>
+
+        <div>
+          <div class="meta-row"><span>TAGUIG — MANILA</span><span>VOL. 01</span></div>
+          <h2 class="display-title">Merry<br>Christmas</h2>
+          <table class="spec-table">
+            <tr><td>Edition</td><td>Winter</td></tr>
+            <tr><td>Mood</td><td>Maroon &amp; Warm</td></tr>
+          </table>
+          <div class="letter-box">
+            <p>Merry Christmas, my dearest Eloisa, my mingg. I want you to know how much I truly love you. Amid all the gift-giving this season, you’re still the greatest gift ever given to me.</p>
+            <p>Enjoy your Christmas, love—I hope we get to celebrate the next one, and every one after that, together.</p>
+            <div class="signoff">Always yours — Lance</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="moments">
+        <div class="env-hint" style="margin-top:16px;">Hover or tap any envelope to open our photos ↓</div>
+        <div class="strip">
+          <div class="envelope-wrap">
+            <div class="envelope">
+              <div class="env-photo"><img src="IMAGES/favfit.jpeg" alt="Fav Fit"></div>
+              <div class="env-bottom"></div>
+              <div class="env-flap"></div>
+              <div class="env-seal">♥</div>
+            </div>
+            <div class="cap">Fav Fit</div>
+          </div>
+          <div class="envelope-wrap">
+            <div class="envelope">
+              <div class="env-photo"><img src="IMAGES/samgy.jpeg" alt="Samgy"></div>
+              <div class="env-bottom"></div>
+              <div class="env-flap"></div>
+              <div class="env-seal">♥</div>
+            </div>
+            <div class="cap">Samgy</div>
+          </div>
+          <div class="envelope-wrap">
+            <div class="envelope">
+              <div class="env-photo"><img src="IMAGES/spontydates.jpeg" alt="Sponty Dates"></div>
+              <div class="env-bottom"></div>
+              <div class="env-flap"></div>
+              <div class="env-seal">♥</div>
+            </div>
+            <div class="cap">Sponty Dates</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mid-grid">
+        <div class="popup-window">
+          <div class="popup-bar"><span>DECEMBER 25</span><span>×</span></div>
+          <div class="popup-body">
+            <div class="num">01.</div>
+            <p style="font-size:11px; margin-top:6px;">EVERY SONG ON MY ROTATION ENDS UP SOUNDING LIKE YOU.</p>
+          </div>
+        </div>
+        <ul class="tracks">
+          <li><span class="track-item"><strong class="track-num">01.</strong> Every The 1975 song</span><span>♪</span></li>
+          <li><span class="track-item"><strong class="track-num">02.</strong> U + Me</span><span>♪</span></li>
+          <li><span class="track-item"><strong class="track-num">03.</strong> Spring Into Summer</span><span>♪</span></li>
+        </ul>
+      </section>
+
+      <section class="archive" id="archive">
+        <div id="notes" style="grid-column: 1 / -1;">
+          <div class="bar-head">Mini Notes</div>
+          <div class="note-card">
+            <p>My heart and I will always love you, palagi at araw-araw.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>© Holiday Zine</span><span>Made for You</span><span>DEC.25</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
